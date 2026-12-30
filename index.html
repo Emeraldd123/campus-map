@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tiles.openfreemap.org; connect-src 'self' https://tiles.openfreemap.org; worker-src blob:; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#ffffff">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Class map">
+<link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png">
+<title>Class map</title>
+<link rel="stylesheet" href="maplibre-gl.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="map" aria-label="Campus map"></div>
+<section id="card" aria-live="polite">
+  <div class="top">
+    <div class="to"><h1 id="place">Loading your map</h1><p id="class"></p></div>
+    <div class="eta" id="eta" hidden><b id="mins"></b><span id="feet"></span></div>
+  </div>
+  <p id="leave"></p>
+  <p id="tip" hidden></p>
+</section>
+<div id="note" role="status" hidden></div>
+<div id="tools">
+  <button id="follow" aria-pressed="false" aria-label="Follow my location"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3 5 20l7-3.4L19 20z" fill="currentColor"/></svg></button>
+  <button id="whole" aria-label="Show the whole route"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
+</div>
+<section id="sheet">
+  <div class="row"><button id="prev" aria-label="Previous class day">&#8249;</button><h2 id="day"></h2><button id="next" aria-label="Next class day">&#8250;</button><a id="gmaps" target="_blank" rel="noreferrer">Google Maps</a></div>
+  <div id="stops"></div>
+</section>
+<script src="maplibre-gl.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
